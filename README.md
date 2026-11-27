@@ -1,5 +1,7 @@
 # Awal: give your voice to Taqbaylit
 
+*Created by app developer **Bessaoudi Abdellah**.*
+
 Awal is an Android app that collects spoken Taqbaylit (Kabyle) with written transcriptions, to build
 speech recognition for our language. You record short clips, type what you said, and send them.
 

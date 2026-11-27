@@ -2,6 +2,8 @@
 
 Terms version: v3-2026-11
 
+Awal is created by app developer **Bessaoudi Abdellah** ("the project owner"), contact: badevapp1@gmail.com.
+
 **Read these terms carefully before you install Awal and before you send any recording.**
 By sending a recording, you confirm that you have read them and that you give your full consent to the
 collection and use of your data described below.
