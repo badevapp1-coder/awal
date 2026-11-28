@@ -7,13 +7,19 @@ speech recognition for our language. You record short clips, type what you said,
 
 ## Download
 
-Go to **[Releases](../../releases/latest)** and download **`Awal-0.1.0.apk`**.
+Go to **[Releases](../../releases/latest)** and download the latest **`Awal-x.y.z.apk`** (currently `Awal-0.1.1.apk`).
+
+Videos (in French):
+- How to download and use Awal: https://www.youtube.com/watch?v=PsvaGo78plQ
+- The project explained: https://youtu.be/i3VAcXUByDc
+
+Already have an older version? Download the new APK and install it over the old one: your recordings are kept.
 
 Requirements: Android 8.0 or newer, about 30 MB of free space, a microphone.
 
 ## Install
 
-1. Open the downloaded `Awal-0.1.0.apk` (from your browser's downloads or your Files app).
+1. Open the downloaded `Awal-x.y.z.apk` (from your browser's downloads or your Files app).
 2. Android may say the app comes from an unknown source. Tap **Settings**, turn on
    **Allow from this source**, then go back and tap **Install**.
 3. If Play Protect warns about an unknown developer, tap **More details → Install anyway**.
@@ -47,14 +53,23 @@ straight to the recording page.
 3. Speak in Taqbaylit (up to 30 seconds; a few sentences is best), then tap **Stop**.
 4. Tap **Listen** to check it. Tap **Record again** to redo it or **Delete** to drop it.
 
-The app warns you if the clip is:
-- **Too short**: record at least 2 seconds.
+The app checks each clip:
+- **Too short**: record at least 2 seconds (the clip can't be sent).
+- **No voice detected**: the recording is silent or only background noise (the clip can't be sent). Record again and speak clearly.
 - **Very quiet**: hold the phone closer to your mouth.
 - **Too loud (distorted)**: move the phone a bit away.
 
 ### 3. Write what you said
 
-Type **exactly what you said, word for word, in Latin letters**. Kabyle letters (č, ḍ, ǧ, ḥ, ɣ, ṛ, ṣ, ṭ, ɛ, ẓ…)
+Type **exactly what you said, word for word, in Latin letters**. You must write **at least 2 words**:
+the app won't send a clip with an empty transcript or only dots or symbols. If your text looks short for the length
+of the recording, the app asks you to check that you wrote everything (you can still send).
+
+Rules, so the data is correct:
+- Write **only what you said**. Don't improvise, don't add or remove words.
+- A word in French, English or another language is written **in that language**, as you said it. **Don't translate.**
+- Speak **your own dialect**, as you speak at home. Words borrowed from other languages are fine.
+Kabyle letters (č, ḍ, ǧ, ḥ, ɣ, ṛ, ṣ, ṭ, ɛ, ẓ…)
 are on the top row of the Awal keyboard. You can switch to your phone keyboard in **Settings ⚙ → Keyboard**;
 the Kabyle letters then appear in a bar under the text box.
 
